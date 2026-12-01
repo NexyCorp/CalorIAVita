@@ -952,7 +952,7 @@ function getAccessiblePanelOrHome(name) {
 function showPanel(name, navEl) {
   // Paywall check para usuários free
   if (currentProfile && isStandardFree()) {
-    const paywalled = ['diary','camera','recipes'];
+    const paywalled = ['diary','recipes'];
     if (paywalled.includes(name)) { openUpgradeModal(); return; }
   }
   // Paywall para painel profissional
