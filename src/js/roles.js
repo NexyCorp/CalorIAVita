@@ -39,7 +39,7 @@ function isPro() {
 
 // Funções de acesso por feature
 function canUseDiary()         { return !isStandardFree(); }
-function canUseCamera()        { return !isStandardFree(); }
+function canUseCamera()        { return isStandardFree(); }
 function canUseRecipes()       { return !isStandardFree(); }
 function canAddRecipe()        { return isStandardPro()||isProfessional()||isAdmin(); }
 function canUseCompare()       { return true; } // todos
