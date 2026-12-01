@@ -38,9 +38,9 @@ function isPro() {
 }
 
 // Funções de acesso por feature
-function canUseDiary()         { return !isStandardFree(); }
+function canUseDiary()         { return true; }
 function canUseCamera()        { return true; }
-function canUseRecipes()       { return !isStandardFree(); }
+function canUseRecipes()       { return true; }
 function canAddRecipe()        { return isStandardPro()||isProfessional()||isAdmin(); }
 function canUseCompare()       { return true; } // todos
 function canUsePatientPanel()  { return isProfessional()||isAdmin(); }
