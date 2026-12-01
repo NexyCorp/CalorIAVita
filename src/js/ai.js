@@ -27,8 +27,8 @@ const HF_VISION_URL = `https://api-inference.huggingface.co/models/${HF_VISION_M
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL        = 'openai/gpt-oss-120b';      // texto geral
 const GROQ_MODEL_FAST   = 'openai/gpt-oss-20b';         // fallback leve
-const GROQ_MODEL_VISION    = 'qwen/qwen3.6-27b'; // visão principal
-const GROQ_MODEL_VISION_FB = 'qwen/qwen3.6-27b'; // fallback visão
+const GROQ_MODEL_VISION    = 'qwen/qwen3.8-27b'; // visão principal
+const GROQ_MODEL_VISION_FB = 'qwen/qwen3.8-27b'; // fallback visão
 
 
 let currentGroqKeyIndex = 0;
